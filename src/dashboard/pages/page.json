@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-page.json",
+  "id": "f44e24c8-b25b-407f-88e1-883be985158a",
+  "title": "first app"
+}
