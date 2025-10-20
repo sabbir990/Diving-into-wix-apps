@@ -1,0 +1,7 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-modal.json",
+  "id": "f63a6907-a346-456e-a500-4a1f8e43b630",
+  "title": "Addon modal",
+  "width": 550,
+  "height": 600
+}

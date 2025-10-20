@@ -22,9 +22,7 @@ const Index: FC = () => {
           actionsBar={
             <Button
               onClick={() => {
-                dashboard.showToast({
-                  message: 'Your first toast message!',
-                });
+                dashboard.openModal('f63a6907-a346-456e-a500-4a1f8e43b630')
               }}
               prefixIcon={<Icons.GetStarted />}
             >
